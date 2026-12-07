@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "How HR Bastion collects, uses and protects your personal information.",
 };
 
-const CONTACT_EMAIL = "callum.sackett@fiscalfix.co.uk";
+const CONTACT_EMAIL = "admin@intentfinders.com";
 
 function Email() {
   return (
@@ -66,7 +66,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-sm mb-6" style={{ color: "#64748B" }}>
-            Last updated: 26 November 2026
+            Last updated: 7 December 2026
           </p>
           <p>
             This policy explains what personal information we collect through HR Bastion, why we collect it, who we
